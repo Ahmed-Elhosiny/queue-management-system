@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حجز دور</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="kiosk-body">
+
+  <header class="kiosk-header">
+    <h1>اختر الخدمة المطلوبة</h1>
+  </header>
+
+  <main id="services" class="service-grid"></main>
+
+  <!-- Ticket modal, also the printable area -->
+  <div id="ticket-modal" class="ticket-modal hidden">
+    <div id="ticket-print" class="ticket-card">
+      <div class="ticket-org">نظام الطوابير</div>
+      <div id="ticket-service" class="ticket-service"></div>
+      <div id="ticket-code" class="ticket-code"></div>
+      <div id="ticket-time" class="ticket-time"></div>
+      <div class="ticket-thanks">شكراً لانتظاركم</div>
+    </div>
+  </div>
+
+  <script src="js/kiosk.js"></script>
+</body>
+</html>

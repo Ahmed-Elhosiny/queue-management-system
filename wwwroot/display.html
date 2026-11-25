@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شاشة عرض الأرقام</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="display-body">
+
+  <header class="display-header">
+    <h1>الرقم الحالي</h1>
+    <div id="waiting-total" class="waiting-total"></div>
+  </header>
+
+  <div id="now-serving" class="now-serving">
+    <div class="now-label">يتم خدمة الآن</div>
+    <div id="now-code" class="now-code">—</div>
+    <div id="now-counter" class="now-counter"></div>
+  </div>
+
+  <main id="counters" class="counters-row"></main>
+
+  <script src="js/display.js"></script>
+</body>
+</html>

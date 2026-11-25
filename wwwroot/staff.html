@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شاشة الموظف</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>شاشة الموظف</h1>
+    <label>الشباك:
+      <select id="counter-select"></select>
+    </label>
+  </header>
+
+  <main class="staff-main">
+
+    <section class="current-card">
+      <h2>العميل الحالي</h2>
+      <div id="current-ticket" class="current-ticket empty">لا يوجد عميل حالياً</div>
+      <div class="actions">
+        <button id="btn-next" class="btn primary">التالي</button>
+        <button id="btn-recall" class="btn" disabled>إعادة النداء</button>
+        <button id="btn-complete" class="btn success" disabled>إنهاء الخدمة</button>
+        <button id="btn-noshow" class="btn warn" disabled>لم يحضر</button>
+      </div>
+      <div class="transfer-row">
+        <select id="transfer-service"></select>
+        <button id="btn-transfer" class="btn" disabled>تحويل لخدمة أخرى</button>
+      </div>
+      <div id="staff-error" class="error"></div>
+    </section>
+
+    <section class="waiting-card">
+      <h2>المنتظرون الآن</h2>
+      <table id="waiting-table">
+        <thead><tr><th>الخدمة</th><th>عدد المنتظرين</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="js/staff.js"></script>
+</body>
+</html>

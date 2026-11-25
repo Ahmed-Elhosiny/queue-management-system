@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الإعدادات والتقارير</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>الإعدادات والتقارير</h1>
+    <a href="index.html" class="btn">الصفحة الرئيسية</a>
+  </header>
+
+  <main class="admin-main">
+
+    <section class="card">
+      <h2>الخدمات</h2>
+      <table id="services-table">
+        <thead><tr><th>الاسم</th><th>الحرف على التذكرة</th><th>مفعلة</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="form-row">
+        <input id="new-service-name" type="text" placeholder="اسم الخدمة">
+        <input id="new-service-prefix" type="text" maxlength="3" placeholder="A" style="width:60px">
+        <button id="btn-add-service" class="btn primary">إضافة خدمة</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>الشبابيك</h2>
+      <table id="counters-table">
+        <thead><tr><th>الاسم</th><th>الخدمات المسموحة (فارغ = الكل)</th><th>مفعل</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="form-row">
+        <input id="new-counter-name" type="text" placeholder="اسم الشباك">
+        <button id="btn-add-counter" class="btn primary">إضافة شباك</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>التقرير اليومي</h2>
+      <div class="form-row">
+        <input id="report-date" type="date">
+        <button id="btn-report" class="btn primary">عرض التقرير</button>
+      </div>
+      <div id="report-summary"></div>
+      <table id="report-table">
+        <thead>
+          <tr>
+            <th>الخدمة</th><th>التذاكر</th><th>تمت خدمتهم</th><th>لم يحضروا</th>
+            <th>ما زالوا منتظرين</th><th>متوسط الانتظار (دقيقة)</th><th>متوسط الخدمة (دقيقة)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <div id="admin-error" class="error"></div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
