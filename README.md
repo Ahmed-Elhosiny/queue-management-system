@@ -15,7 +15,7 @@
 
 ## التشغيل
 
-1. ثبّت **.NET 8 SDK** من https://dotnet.microsoft.com/download
+1. ثبّت **.NET 10 SDK** من https://dotnet.microsoft.com/download
 2. من مجلد المشروع:
 
 ```bash
@@ -68,7 +68,7 @@ wwwroot/                الصفحات الأربع (HTML/CSS/JS بدون أي �
 
 ## ملاحظات تقنية
 
-- .NET 8 + ASP.NET Core Minimal APIs + Entity Framework Core (SQLite).
+- .NET 10 + ASP.NET Core Minimal APIs + Entity Framework Core (SQLite).
 - الترقيم لكل خدمة في اليوم بشكل مستقل، ومحمي من التكرار عند ضغط جهازين في
   نفس اللحظة.
 - واجهة الصفحات عربية RTL، وحرف التذكرة لاتيني لتفادي مشاكل خطوط الطابعات
@@ -82,9 +82,9 @@ A local web app for customer queue management: a touch kiosk that issues
 numbered tickets, a big "now serving" display with a chime, a staff console
 (next / recall / complete / no-show / transfer), and a daily report.
 
-- **Stack:** .NET 8, ASP.NET Core minimal APIs, EF Core with a local SQLite
+- **Stack:** .NET 10, ASP.NET Core minimal APIs, EF Core with a local SQLite
   file, plain HTML/JS pages (no frontend build step).
-- **Run:** install the .NET 8 SDK, then `dotnet run` and open
+- **Run:** install the .NET 10 SDK, then `dotnet run` and open
   `http://localhost:5000`.
 - **Printing:** kiosk tickets print automatically to the Windows default
   printer (80 mm thermal layout). Use the browser's `--kiosk-printing` mode
